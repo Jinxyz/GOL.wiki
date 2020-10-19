@@ -5,8 +5,9 @@ Syftet med arbetet var att koda ett Game of Life för att lära oss mer om objek
 
 ## Bakgrund
 Vi har arbetat med objektorienterad programmering. I uppgiften användes arrays (listor), konstruktorer, getters, setters och variabler som int. 
-* Berätta om ditt planeringsarbete. Vår planering var att stryka under alla substantiv och arbete med klassdiagram. På så sätt kunde vi se vad vi behövde programmera och i vilken ordning utifrån vilka klasser som styrde över vad. 
-* Redovisa din planering och dess delar.
+
+Vår planering var att stryka under alla substantiv och arbete med klassdiagram. På så sätt kunde vi se vad vi behövde programmera och i vilken ordning utifrån vilka klasser som styrde över vad. 
+
 
 ## Positiva erfarenheter
 Det gick relativt bra att hitta vilka klasser som skulle användas för projektet. Det var ganska enkelt att se eftersom vi hade strukit under substantiv från wikipediasidan. Utöver det tycker jag att det gick relativt bra att arbeta med constructors, getters, och setters, även fast vi inte kom så långt. Jag känner att jag hade en grund till hur de fungerade vilket är anledningen till att det gick ganska bra. Jag tycker själv att jag hade en någorlunda bra förståelse av koden som användes för att skapa grafiken till spelet. 
